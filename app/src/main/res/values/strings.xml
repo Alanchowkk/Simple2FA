@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">极简 2FA</string>
+    <string name="export_action">导出</string>
+    <string name="refresh_action">刷新</string>
+    <string name="scan_qr">扫码添加</string>
+    <string name="manual_add">手动添加</string>
+    <string name="grant_permission">去授权</string>
+</resources>
